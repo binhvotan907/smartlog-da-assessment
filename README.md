@@ -1,3 +1,17 @@
+# Bài làm Data Analyst Assessment — Smartlog
+
+Bài làm phân tích dữ liệu vận hành AcmeFoods trong giai đoạn tháng 02–04/2026, tập trung vào KPI OTIF và vấn đề giao trễ của nhóm hàng FRESH.
+
+## Xem nhanh
+
+- [Tóm tắt bài nộp](submission_summary.md)
+- [Data Profiling](code/01_data_profiling.ipynb)
+- [Phân tích KPI OTIF](code/02_otif_analysis.ipynb)
+- [Email trả lời SC Manager](code/03_sc_manager_email.ipynb)
+- [Đề xuất widget](code/04_dashboard_widget.md)
+- [Dashboard PDF](dashboard/AcmeFoods_OTIF_Dashboard.pdf)
+
+
 # Data Analyst Assessment — Smartlog (customer: AcmeFoods)
 
 Repo này chứa **bài test Data Analyst (1-2 năm kinh nghiệm)** cho vị trí **DA tại Smartlog** + **dataset mẫu** để bạn làm tại nhà.
